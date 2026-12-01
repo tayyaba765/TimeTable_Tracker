@@ -24,13 +24,24 @@ CSP: 📋 "Follow the rules."
 Backtracking: ↩️ "If stuck, go back."
 MRV: 🎯 "Solve the most restricted thing first."
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/474b80eb-80a0-40a6-98f0-3436573c26bd" />
+
+
+
 | Rank | Algorithm | Type | Simple Idea | Your Result |
 | :---: | :--- | :--- | :--- | :--- |
 | 🥇 1 | **Genetic Algorithm** | Evolutionary / population-based | Creates many schedules and evolves the better ones | **Best** |
 | 🥈 2 | **Tabu Search** | Local search / metaheuristic | Improves a schedule while remembering bad/recent moves | Very good |
-| 🥉 3 | **Simulated Annealing** | Local search / metaheuristic | Makes improvements but sometimes accepts worse moves to escape trapsStart with one solution and look around it for a better solution. | Good |
+| 🥉 3 | **Simulated Annealing** | Local search / metaheuristic | Makes improvements but sometimes accepts worse moves to escape traps. Starts with one solution and looks around it for a better solution. | Good |
 | 4 | **Greedy + Repair** | Greedy / heuristic | Makes the best-looking choice now, then repairs problems | Fast but weaker |
-| 5 | **CSP Backtracking (MRV)** | Constraint satisfaction / exact search | Tries possibilities while respecting constraints; backtracks when stuckA Constraint Satisfaction Problem is a problem where you have:
+| 5 | **CSP Backtracking (MRV)** | Constraint satisfaction / exact search | Tries possibilities while respecting constraints; backtracks when stuck. Uses Constraint Satisfaction Problem rules. | Very fast but poor soft-score |
+
+
+
+
+
+
+
+Problem is a problem where you have:
 1. Variables
 2. Possible values
 3. Rules/constraints and if does-not work go back and try again  | Very fast but poor soft-score |
