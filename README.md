@@ -16,7 +16,13 @@ subject name ,periods,lab_room,max_per_day,double_period,morning_priority
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/8b5a0c2a-7b43-4d69-a78f-71e4f178cffd" />
 ## best algorithm
 is genetic
-
+Genetic: 🧬 "Evolve solutions."
+Tabu: 🚫 "Search, but remember where I've been."
+Simulated Annealing: 🔥 "Sometimes accept a bad move to escape."
+Greedy: 🏃 "Take the best choice now."
+CSP: 📋 "Follow the rules."
+Backtracking: ↩️ "If stuck, go back."
+MRV: 🎯 "Solve the most restricted thing first."
 <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/474b80eb-80a0-40a6-98f0-3436573c26bd" />
 | Rank | Algorithm | Type | Simple Idea | Your Result |
 | :---: | :--- | :--- | :--- | :--- |
